@@ -139,7 +139,7 @@ A manager can change this rule in one place and every report updates.
 | 4 | `home_ownership` | Loans (count) and Default Rate |
 | 5 | `grade` | Loans (count), Total Amount (sum of `loan_amnt`) and Default Rate |
 
-![Pivot tables](02_pivots.png)
+![Pivot tables](02_pivot.png)
 
 ### 4. Accuracy checks
 
