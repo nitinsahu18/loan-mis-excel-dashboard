@@ -240,14 +240,10 @@ These are suggestions based on this sample, not proof of cause.
 ```
 loan-mis-excel-dashboard/
 ├── 01_dashboard.png
+├── 02.pivot.png
 ├── 03.checks.png
 ├── 04_data.png
 ├── Loan_Portfolio_MIS_Report.xlsx
-├── Pivot 1.png
-├── Pivot 2.png
-├── Pivot 3.png
-├── Pivot 4.png
-├── Pivot 5.png
 ├──  README.md
 ```
 
