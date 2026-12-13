@@ -239,13 +239,16 @@ These are suggestions based on this sample, not proof of cause.
 
 ```
 loan-mis-excel-dashboard/
-├── README.md
+├── 01_dashboard.png
+├── 03.checks.png
+├── 04_data.png
 ├── Loan_Portfolio_MIS_Report.xlsx
-└── screenshots/
-    ├── 01_dashboard.png
-    ├── 02_pivots.png
-    ├── 03_checks.png
-    └── 04_data.png
+├── Pivot 1.png
+├── Pivot 2.png
+├── Pivot 3.png
+├── Pivot 4.png
+├── Pivot 5.png
+├──  README.md
 ```
 
 ---
