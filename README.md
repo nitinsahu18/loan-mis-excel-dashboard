@@ -6,7 +6,7 @@ The workbook has pivot tables, risk rules, a self-checking accuracy sheet and a 
 
 > **Personal project on public data.** It uses an open Kaggle dataset and contains no bank data.
 
-![Dashboard](screenshots/01_dashboard.png)
+![Dashboard](01_dashboard.png)
 
 ---
 
@@ -127,7 +127,7 @@ A manager can change this rule in one place and every report updates.
 
 `Risk_Level` is colour coded with conditional formatting: green for Low, yellow for Medium, red for High.
 
-![Data sheet](screenshots/04_data.png)
+![Data sheet](04_data.png)
 
 ### 3. Pivot tables
 
@@ -139,7 +139,7 @@ A manager can change this rule in one place and every report updates.
 | 4 | `home_ownership` | Loans (count) and Default Rate |
 | 5 | `grade` | Loans (count), Total Amount (sum of `loan_amnt`) and Default Rate |
 
-![Pivot tables](screenshots/02_pivots.png)
+![Pivot tables](02_pivots.png)
 
 ### 4. Accuracy checks
 
@@ -168,7 +168,7 @@ Overall status formula, in cell G1:
 =IF(COUNTIF(E2:E10,"ERROR")=0,"ALL CHECKS PASSED","CHECK FAILED")
 ```
 
-![Checks sheet](screenshots/03_checks.png)
+![Checks sheet](03_checks.png)
 
 ### 5. Dashboard
 
